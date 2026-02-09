@@ -1,0 +1,50 @@
+[DEFAULT]
+
+# Korjauskertoimet vertailuanturille
+a = 0.01
+b = 0.99
+
+# Sijainti johon tallennetaan tulokset
+#savefold = /home/laitinea/Documents/Kalibrointisofta/tulokset
+#savefold = /home/laitinea/Documents/Kalibrointisofta/tulokset2
+savefold = /home/laitinea/Documents/Kalibrointisofta/tulokset_esimerkki
+
+# Suurin sallittu anturien määrä
+smax = 16
+
+[calibration_settings]
+
+# Asetukset analogiselle kalibroinnille
+# Kalibroinnin alin arvo
+lowpoint = 30
+
+# Kalibroinnin korkein arvo
+highpoint = 95
+
+# Kalibrointiaskel
+step = 1
+
+# Tehdäänkö hystereesis-testi (True = tehdään, False = Ei tehdä)
+hyst_test = True
+
+
+# Kalibroinnin rajat 
+[calibration_thresholds]
+
+# Suurin sallittu b:n poikkeama 1:stä
+slope_threshold = 0.1
+
+# Suurin sallittu a:n poikkeama 0:sta
+intercept_threshold = 10
+
+# Suurin sallittu poikkeama omaan pns-suoraan
+regline_threshold = 3
+
+# Suurin sallittu poikkeama vertailuanturiin
+ref_threshold = 4
+
+# Suurin sallittu hystereesis
+hyst_threshold = 3
+
+# Pienin sallittu r2-arvo
+r2_threshold = 0.995

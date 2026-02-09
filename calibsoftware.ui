@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<interface version="1.0">
+  <object class="ttk.Frame" id="mainwindow">
+    <property name="height">800</property>
+    <property name="width">800</property>
+    <layout manager="grid">
+      <property name="column">0</property>
+      <property name="propagate">True</property>
+      <property name="row">0</property>
+    </layout>
+    <child>
+      <object class="ttk.Frame" id="fcontainer">
+        <property name="height">400</property>
+        <property name="width">400</property>
+        <layout manager="grid">
+          <property name="column">0</property>
+          <property name="columnspan">5</property>
+          <property name="padx">5</property>
+          <property name="pady">5</property>
+          <property name="propagate">True</property>
+          <property name="row">0</property>
+          <property name="rowspan">15</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Button" id="quitButton">
+        <property name="command">on_quit_button_click</property>
+        <property name="text" translatable="yes">Sulje</property>
+        <layout manager="grid">
+          <property name="column">1</property>
+          <property name="padx">5</property>
+          <property name="pady">5</property>
+          <property name="propagate">True</property>
+          <property name="row">16</property>
+          <property name="sticky">e</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Button" id="startButton">
+        <property name="command">on_start_button_click</property>
+        <property name="default">normal</property>
+        <property name="takefocus">false</property>
+        <property name="text" translatable="yes">Aloita</property>
+        <layout manager="grid">
+          <property name="column">2</property>
+          <property name="padx">5</property>
+          <property name="pady">5</property>
+          <property name="propagate">True</property>
+          <property name="row">16</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Frame" id="fcontainerTemp">
+        <property name="height">400</property>
+        <property name="width">400</property>
+        <layout manager="grid">
+          <property name="column">6</property>
+          <property name="columnspan">5</property>
+          <property name="padx">5</property>
+          <property name="pady">5</property>
+          <property name="propagate">True</property>
+          <property name="row">0</property>
+          <property name="rowspan">15</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Button" id="measureButton">
+        <property name="command">on_measure_button_click</property>
+        <property name="compound">top</property>
+        <property name="cursor">arrow</property>
+        <property name="state">normal</property>
+        <property name="text" translatable="yes">Mittaa</property>
+        <layout manager="grid">
+          <property name="column">3</property>
+          <property name="propagate">True</property>
+          <property name="row">16</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="tk.Message" id="HumidMsg">
+        <property name="text" translatable="yes">Kosteus: </property>
+        <property name="textvariable">string:HumidVar</property>
+        <property name="width">110</property>
+        <layout manager="grid">
+          <property name="column">6</property>
+          <property name="propagate">True</property>
+          <property name="row">16</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="tk.Message" id="TempMsg">
+        <property name="text" translatable="yes">Lämpötila:</property>
+        <property name="textvariable">string:TempVar</property>
+        <property name="width">110</property>
+        <layout manager="grid">
+          <property name="column">8</property>
+          <property name="propagate">True</property>
+          <property name="row">16</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Button" id="readyButton">
+        <property name="command">on_ready_button_click</property>
+        <property name="text" translatable="yes">Valmis</property>
+        <layout manager="grid">
+          <property name="column">4</property>
+          <property name="propagate">True</property>
+          <property name="row">16</property>
+        </layout>
+      </object>
+    </child>
+  </object>
+</interface>
